@@ -1,12 +1,18 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
+﻿
 namespace EscolaTecnica
 {
-    internal class Professor
+    class Professor : Pessoa
     {
+        public String Disciplina {  get; set; }
+    
+        public Professor(string nome, string disciplina): base(nome)
+        {
+            Disciplina = disciplina;
+        }
+
+        public override void ExibirInformacoes()
+        {
+            Console.WriteLine($"[PROFESSOR]: Nome: {Nome}, Disciplina:{Disciplina}");
+        }
     }
 }
