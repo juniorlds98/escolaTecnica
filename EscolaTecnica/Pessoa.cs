@@ -1,7 +1,7 @@
 ﻿namespace EscolaTecnica
 {
     //Clase abstrata, serve como modelo base que não pode ser instanciada
-    public static class Pessoa
+    public class Pessoa
     {
         //Campo privado para armazenar o nome de forma protegida (encapsulamento)
         //Recebe o dado real

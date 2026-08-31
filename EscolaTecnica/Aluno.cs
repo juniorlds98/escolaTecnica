@@ -9,7 +9,7 @@
 
         public Aluno(string nome, string cursoTecnico): base(nome)
         {
-            cursoTecnico = cursoTecnico;
+            CursoTecnico = cursoTecnico;
         }
         //Sobreescrever o método herdado da classe base para fornecer uma implementação especifica (polimorfismo)
         public override void ExibirInformacoes()
